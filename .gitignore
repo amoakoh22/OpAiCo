@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+*.tmp
+output/*.png
+output/*.gif
+output/*.mp4
+!output/.gitkeep
+# Keep personal local avatars and profile overrides out of the public open-source repo
+assets/avatar.*
+assets/*headshot*
+brand-studio/brand_profile.local.json

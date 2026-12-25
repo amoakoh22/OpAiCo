@@ -1,0 +1,51 @@
+{
+  "project": "OpAiCo",
+  "brand_name": "OpAiCo • Obsidian Telemetry",
+  "default_profile": {
+    "kicker_prefix": "OPAICO • OPEN AI CONTENT HUB",
+    "display_name": "OpAiCo",
+    "profile_url": "github.com/amoakoh22/OpAiCo",
+    "monogram": "OP",
+    "headshot_rel_path": "assets/avatar.jpg"
+  },
+  "palette": {
+    "outer_frame": "#0B0F14",
+    "card_surface": "#F7F9FC",
+    "hairline": "#CBD5E1",
+    "primary_text": "#0F172A",
+    "muted_text": "#475569",
+    "accents": {
+      "cobalt": "#1E3A5F",
+      "teal": "#0F766E",
+      "crimson": "#9F2D2D",
+      "ochre": "#B45309",
+      "gunmetal": "#334155"
+    }
+  },
+  "presets": {
+    "linkedin_portrait": {
+      "width": 1080,
+      "height": 1350,
+      "aspect": "4:5",
+      "platform": "LinkedIn"
+    },
+    "linkedin_square": {
+      "width": 1080,
+      "height": 1080,
+      "aspect": "1:1",
+      "platform": "LinkedIn"
+    },
+    "x_landscape": {
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "platform": "X"
+    },
+    "x_square": {
+      "width": 1080,
+      "height": 1080,
+      "aspect": "1:1",
+      "platform": "X"
+    }
+  }
+}

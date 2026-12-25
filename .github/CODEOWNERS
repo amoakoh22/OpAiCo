@@ -1,0 +1,8 @@
+# Default repository ownership
+* @amoakoh22
+
+# Security, governance & evaluation gates require maintainer review
+/.github/ @amoakoh22
+/evals/ @amoakoh22
+/SECURITY.md @amoakoh22
+/brand-studio/ @amoakoh22
