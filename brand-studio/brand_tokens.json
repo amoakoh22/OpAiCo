@@ -1,0 +1,50 @@
+{
+  "brand_name": "Obsidian Telemetry",
+  "owner": {
+    "kicker_prefix": "SAMUEL AMOAKOH • AI EXPERT",
+    "display_name": "Samuel Amoakoh, AI Expert",
+    "linkedin": "linkedin.com/in/samuel-amoakoh-740709216",
+    "monogram": "SA",
+    "headshot_rel_path": "assets/samuel_headshot.jpg"
+  },
+  "palette": {
+    "outer_frame": "#0B0F14",
+    "card_surface": "#F7F9FC",
+    "hairline": "#CBD5E1",
+    "primary_text": "#0F172A",
+    "muted_text": "#475569",
+    "accents": {
+      "cobalt": "#1E3A5F",
+      "teal": "#0F766E",
+      "crimson": "#9F2D2D",
+      "ochre": "#B45309",
+      "gunmetal": "#334155"
+    }
+  },
+  "presets": {
+    "linkedin_portrait": {
+      "width": 1080,
+      "height": 1350,
+      "aspect": "4:5",
+      "platform": "LinkedIn"
+    },
+    "linkedin_square": {
+      "width": 1080,
+      "height": 1080,
+      "aspect": "1:1",
+      "platform": "LinkedIn"
+    },
+    "x_landscape": {
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "platform": "X"
+    },
+    "x_square": {
+      "width": 1080,
+      "height": 1080,
+      "aspect": "1:1",
+      "platform": "X"
+    }
+  }
+}

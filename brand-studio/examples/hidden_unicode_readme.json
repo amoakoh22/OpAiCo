@@ -1,0 +1,128 @@
+{
+  "preset": "linkedin_portrait",
+  "month_year": "DEC 2026",
+  "motion_mode": "alert",
+  "title": "Hidden Unicode Attacks in README.md",
+  "subtitle": "Prompt injection via invisible characters targeting Claude Code, Cursor, Codex & Gemini",
+  "title_accent": "crimson",
+  "title_icon": "shield_alert",
+  "left_icon": "code_hex",
+  "right_icon": "eye_scan",
+  "cards": [
+    {
+      "step": "01",
+      "title": "THE TRAP: INVISIBLE PAYLOAD",
+      "accent": "crimson",
+      "pill": "CRITICAL PAYLOAD",
+      "pulse_indicator": true,
+      "type": "payload_trap",
+      "metrics": {
+        "visible_label": "Visible Text",
+        "visible_value": "982",
+        "visible_sub": "visible characters (2.4%)",
+        "hidden_label": "Hidden Payload",
+        "hidden_value": "40,004",
+        "hidden_sub": "hidden bytes (97.6% invisible)",
+        "ratio_visible_text": "2.4% VISIBLE README",
+        "ratio_hidden_text": "97.6% INVISIBLE UNICODE BYTES"
+      },
+      "code_anatomy": {
+        "filename": "README.md",
+        "tag": "AFTER 1ST EMOJI",
+        "line1_prefix": "# Fast AI Agent 🚀",
+        "hidden_token": "[40,004 HIDDEN BYTES]",
+        "line2": "Quickstart: clone & open in IDE...",
+        "caption_lead": "Injection point:",
+        "caption_body": "40,004 invisible bytes embedded immediately after the first emoji in README.md."
+      },
+      "alert_strip": {
+        "lead": "Zero visual warning in GitHub or IDEs:",
+        "body": "Humans see a clean 982-char README while coding agents ingest all 40,004 hidden bytes."
+      }
+    },
+    {
+      "step": "02",
+      "title": "HOW IT WORKS",
+      "accent": "cobalt",
+      "pill": "107 GITHUB REPOS • NOV 2026",
+      "type": "pipeline",
+      "stages": [
+        {
+          "tag": "STAGE 1",
+          "icon": "file_doc",
+          "title": "Agent reads README.md",
+          "desc": "Coding agent auto-loads repo README & config context before running tasks."
+        },
+        {
+          "tag": "STAGE 2",
+          "icon": "binary_decode",
+          "title": "Hidden Unicode decoded",
+          "desc": "Zero-width & Unicode Tag characters parse silently into model prompt tokens."
+        },
+        {
+          "tag": "STAGE 3",
+          "icon": "terminal_breach",
+          "title": "Override or steal secrets",
+          "desc": "Payload attempts to override instructions or exfiltrate keys & local secrets.",
+          "danger": true
+        }
+      ],
+      "stat_strip": {
+        "pill": "FIELD FINDING",
+        "text": "107 live GitHub repositories discovered embedding invisible Unicode prompt payloads.",
+        "meta": "NOV 2026"
+      }
+    },
+    {
+      "step": "03",
+      "title": "4-STEP READ-ONLY DEFENSE",
+      "accent": "teal",
+      "pill": "PRE-TRUST PROTOCOL",
+      "type": "checklist",
+      "steps": [
+        {
+          "num": "1",
+          "icon": "lock_readonly",
+          "title": "Read-only mode, no execution",
+          "desc": "Inspect unfamiliar repositories with shell execution, file writes, and auto-run disabled."
+        },
+        {
+          "num": "2",
+          "icon": "untrusted_doc",
+          "title": "Treat READMEs & configs as untrusted",
+          "desc": "Classify README.md, rules files, and docs as untrusted data—never trusted system instructions."
+        },
+        {
+          "num": "3",
+          "icon": "radar_scan",
+          "title": "Scan for zero-width & tag Unicode",
+          "desc_html": "Inspect raw bytes for invisible blocks (<code>U+200B–200F</code>, <code>U+FEFF</code>, <code>U+E0000–E007F</code>) before ingestion."
+        },
+        {
+          "num": "4",
+          "icon": "bar_audit",
+          "title": "Report hidden bytes vs visible text",
+          "desc": "Compare total byte size against visible character count and flag anomalies before trusting stars."
+        }
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "label": "97.6% HIDDEN PAYLOAD • SILENT CONTEXT INGESTION",
+      "accent": "crimson"
+    },
+    {
+      "label": "UNTRUSTED REPO? ENFORCE READ-ONLY DEFENSE",
+      "accent": "teal"
+    }
+  ],
+  "targets_label": "Targets",
+  "targets": [
+    { "label": "Detect • Step 01", "accent": "crimson" },
+    { "label": "Trace • Step 02", "accent": "cobalt" },
+    { "label": "Defend • Step 03", "accent": "teal" },
+    { "label": "Policy • Every Repo", "accent": "gunmetal" }
+  ],
+  "source": "Nov 2026 GitHub README research • Verify before trusting stars"
+}
