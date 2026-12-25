@@ -21,10 +21,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -38,10 +38,10 @@ jobs:
     needs: unicode-and-injection-scan
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -54,7 +54,7 @@ jobs:
         run: |
           python3 -m pip install --upgrade pip
           python3 -m pip install -r brand-studio/requirements.txt
-          python3 -m playwright install chromium
+          python3 -m playwright install --with-deps chromium
 
       - name: Run full deterministic eval suite
         run: python3 -m unittest discover -s evals -v
